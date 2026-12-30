@@ -13,14 +13,14 @@ Report on the merchant's store from bluebarry's numbers. Every figure comes from
    - `storePerformance`: orders, average order value, conversion, new and returning customers, bestsellers, products bought together. Say where the order history starts when it says so.
    - Quizzes: `quizFunnelPerformance` for every quiz, and `quizSummary` with `compareToPrevious` for the trend. Report `quizInsights` ranks what to fix.
    - Search: `searchAnalytics`, and `searchZeroResults` per search profile when the zero-result rate stands out.
-   - `recommendationPerformance` and `popupPerformance` when those run.
+   - `recommendationPerformance`, `postPurchasePerformance` (for after-payment, thank-you and order-status pages, which `recommendationPerformance` omits), `collectionPagePerformance` / `smartOrder`, `shopperChatPerformance`, and `popupPerformance` when those run.
 4. Read `get_guide` topic `analytics` before you interpret, and topic `optimize` before you propose work.
 
 ## Write
 
 5. Open with three headline numbers and how each moved. Then one short section per surface: what happened and why it matters.
 6. Quote differences the tools computed as they are, never recompute them. Call something better or worse only when the result's verdict says so; "too early" stays too early.
-7. End with at most three next steps, each sized in money from the numbers you read and each one thing bluebarry can do (a quiz question to fix, synonyms for searches that find nothing, a recommendation block for products bought together). Offer to build the first one.
+7. End with at most three next steps, each sized in money from the numbers you read and each one thing bluebarry can do (a quiz question to fix, synonyms for searches that find nothing, a recommendation widget for products bought together). Offer to build the first one.
 
 ## Deliver
 

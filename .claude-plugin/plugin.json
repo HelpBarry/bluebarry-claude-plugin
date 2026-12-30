@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "bluebarry",
   "displayName": "bluebarry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build and run your online store's product quizzes, on-site search, popups, collection pages and recommendations on its real catalog, report how they perform, and publish with your approval.",
   "author": {
     "name": "Bluebarry AI",
